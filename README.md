@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Endwell 👋
 
-<!--
-**Endwell88/Endwell88** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring web developer from Nigeria, building with HTML, CSS and JavaScript.
 
-Here are some ideas to get you started:
+## Featured project
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Atf Todo
+A to-do list web app with sign up, login, tasks and lists, saved in the browser with localStorage.
+
+- Live app: https://endwell88.github.io/Atf-project/
+- Code: https://github.com/Endwell88/Atf-project
+
+## Currently learning
+- JavaScript
+- Responsive web design
+- Git and GitHub
+
+## Tools
+HTML · CSS · JavaScript · Git · GitHub
